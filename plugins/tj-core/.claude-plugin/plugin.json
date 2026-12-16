@@ -1,0 +1,12 @@
+{
+  "name": "tj-core",
+  "version": "1.0.0",
+  "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer.",
+  "author": {
+    "name": "Tyler Johnson",
+    "url": "https://github.com/tylerjohnsondesign"
+  },
+  "homepage": "https://github.com/tylerjohnsondesign/skills",
+  "repository": "https://github.com/tylerjohnsondesign/skills",
+  "keywords": ["interview", "code-review", "wordpress", "laravel", "react"]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "tylerjohnson",
+  "owner": {
+    "name": "Tyler Johnson",
+    "url": "https://github.com/tylerjohnsondesign"
+  },
+  "metadata": {
+    "description": "Tyler Johnson's skills, commands and agents for Laravel, WordPress, WooCommerce and React work."
+  },
+  "plugins": [
+    {
+      "name": "tj-core",
+      "source": "./plugins/tj-core",
+      "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer.",
+      "category": "development"
+    },
+    {
+      "name": "tj-design",
+      "source": "./plugins/tj-design",
+      "description": "Frontend design, motion, polish and UI review for Laravel, WordPress, WooCommerce and React.",
+      "category": "design"
+    },
+    {
+      "name": "tj-marketing",
+      "source": "./plugins/tj-marketing",
+      "description": "SEO, analytics, content and marketing planning for agency clients: stores and service businesses.",
+      "category": "marketing"
+    }
+  ]
+}

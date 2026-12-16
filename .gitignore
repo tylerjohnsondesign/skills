@@ -1,0 +1,10 @@
+# Upstream source copies, kept local only
+examples/
+
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.env
+.env.*
+.claude/settings.local.json

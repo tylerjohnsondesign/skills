@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+plugins/tj-design/skills/impeccable/scripts/impeccable text eol=lf
+*.png binary
+*.jpg binary

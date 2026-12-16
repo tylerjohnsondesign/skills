@@ -1,0 +1,12 @@
+{
+  "name": "tj-marketing",
+  "version": "1.0.0",
+  "description": "SEO, analytics, content and marketing planning for agency clients: stores and service businesses.",
+  "author": {
+    "name": "Tyler Johnson",
+    "url": "https://github.com/tylerjohnsondesign"
+  },
+  "homepage": "https://github.com/tylerjohnsondesign/skills",
+  "repository": "https://github.com/tylerjohnsondesign/skills",
+  "keywords": ["seo", "marketing", "analytics", "woocommerce", "agency"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "tj-design",
+  "version": "1.0.0",
+  "description": "Frontend design, motion, polish and UI review for Laravel, WordPress, WooCommerce and React.",
+  "author": {
+    "name": "Tyler Johnson",
+    "url": "https://github.com/tylerjohnsondesign"
+  },
+  "homepage": "https://github.com/tylerjohnsondesign/skills",
+  "repository": "https://github.com/tylerjohnsondesign/skills",
+  "keywords": ["design", "ui", "animation", "wordpress", "woocommerce", "laravel", "react"]
+}

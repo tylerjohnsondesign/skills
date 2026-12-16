@@ -1,0 +1,17 @@
+{
+  "description": "Loads Tyler's house rules at the start of every session.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cat \"${CLAUDE_PLUGIN_ROOT}/house-rules.md\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
