@@ -3,7 +3,7 @@ name: programmatic-seo
 description: "Plans and builds SEO pages at scale from templates and real data on WordPress (custom post types, ACF), WooCommerce (attributes, categories), Laravel or React. Use for location, service-area, comparison, compatibility, directory or '[X] for [Y]' page sets, or to judge whether a set will rank or look thin. Includes a thin-page gate before anything is indexed. For audits use seo-audit, for editorial planning use content-strategy."
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "programmatic-seo from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
 ---
 
@@ -106,16 +106,32 @@ Use the stack the client already has. How to build the set and the gate on each 
 
 Choosing a new platform, or checking limits: [implementation-platforms.md](references/implementation-platforms.md).
 
-## Step 6: Launch in batches
+## Step 6: Pilot, then batches
 
-1. **Ship the best 20–50.** Highest demand, fullest data.
-2. **Wait for evidence.** Indexed? Impressions? Any orders or calls? Give it weeks, not days.
+**The 10-page rule.** Build and publish 10 pages. Generate no more until the pilot passes. It applies even when the data for 2,000 is ready and the client is in a hurry.
+
+1. **Pick the 10 on purpose.** Six with the fullest data and best demand, two typical, two with the thinnest data that still pass the gate. Ten perfect pages prove nothing about the rest.
+2. **Link them** from the hub, put them in their own sitemap, and request indexing for the hub.
+3. **Wait 3-4 weeks.** Check each URL with URL Inspection in Search Console.
+
+| Pilot result | Do |
+|---|---|
+| 8 or more indexed, and impressions starting | Go to batches |
+| 5 to 7 indexed | Compare the ones left out with the ones that got in. Fix the template or data, wait again |
+| Fewer than 5, or "Crawled - currently not indexed" on most | Stop. Google has seen them and passed. Change the pattern or build fewer pages by hand |
+
+The cut-offs are working rules, not Google's. A new domain is slower, so give it longer before you judge. Tell the client the date of the check when you publish.
+
+**Then batches:**
+
+1. **Ship the next best 20-50.**
+2. **Wait for evidence.** Indexed? Impressions? Any orders or calls?
 3. **Fix the template before adding rows.** Every flaw is multiplied by the page count.
 4. **Expand** only while new pages index and earn impressions.
 
 Put the set in its own sitemap file so Search Console reports it separately.
 
-**Before each batch:**
+**Before the pilot and each batch:**
 - [ ] Gate passed for every page in the batch
 - [ ] Unique titles and descriptions, checked in a crawl
 - [ ] Server-rendered HTML
@@ -142,7 +158,7 @@ Put the set in its own sitemap file so Search Console reports it separately.
 4. **Template:** URL, title, description, sections, display conditions, schema, links.
 5. **Gate:** the checks and thresholds for this set.
 6. **Build plan:** stack, files, import method.
-7. **Batches:** what ships first, and what must be true to continue.
+7. **Pilot:** the 10 URLs, why each was picked, the check date, and what must be true to continue. Then the batches.
 
 ## Hand off to
 

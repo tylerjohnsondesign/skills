@@ -66,7 +66,7 @@ Use accurate, public business facts in any LocalBusiness markup. Route the rest 
 - **The rest of this skill (seo-audit):** crawling, indexing, redirects, speed, and technical diagnosis.
 - **site-architecture:** location hierarchy, navigation, and internal links.
 - **programmatic-seo:** scaling a justified page pattern backed by real data.
-- **ai-seo:** visibility in AI answers when that is part of the request.
+- **[ai-search.md](ai-search.md):** visibility in AI answers when that is part of the request.
 
 ## Return a Decision and an Actionable Artifact
 

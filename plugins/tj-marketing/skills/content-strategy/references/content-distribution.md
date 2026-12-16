@@ -75,4 +75,4 @@ For each major piece, produce:
 
 ## Related
 
-- **ai-seo** — making owned content citable by LLMs (another distribution surface)
+- **seo-audit**, `ai` mode: making owned content citable in AI answers (another distribution surface)

@@ -4,7 +4,7 @@ Use this only when the client asked for the 12-month plan. The default is [clien
 
 Funding-stage lines apply to funded startups only. For a store or service business, replace "funding stage" with "budget or retainer tier". Each section has a purpose, a structure, and inline prompts for what to draft.
 
-The Quietude plan (see `references/example-quietude.md`) is one illustrative plan for a hardware-and-software consumer client. Match its specificity—owner-assigned moves, skipped ideas with reasons, and named open decisions—not its channel mix, section lengths, or numbers.
+For the level of detail to aim for, see [example-store.md](example-store.md). It is a 90-day plan for a made-up store, so match how specific it is (named owners, skipped ideas with reasons, open decisions), not its length or numbers.
 
 ## Contents
 - [Title block](#title-block)
@@ -190,7 +190,7 @@ Week-by-week breakdown of the ships in the first quarter.
 Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 
 ### Skills + tools
-- **Skills:** list the installed skills that do the work (`seo-audit`, `ai-seo`, `content-strategy`, `programmatic-seo`, etc.)
+- **Skills:** list the installed skills that do the work (`seo-audit`, `content-strategy`, `programmatic-seo`, etc.)
 - **MCPs / APIs:** list connections (Ahrefs API, GA4 MCP, Typefully MCP, Stripe MCP for LTV math, etc.)
 
 ---
@@ -251,7 +251,7 @@ Quarter-by-quarter outcome state (Q1 / Q2 / Q3 / Q4).
 - Gifting flows (for consumer / hardware)
 
 ### Skills + tools
-`marketing-ideas`, `public-relations`. Name the referral tool and owner.
+No skill covers this. Name the referral tool and owner. Ideas are in [ideas-by-category.md](ideas-by-category.md).
 
 ---
 
@@ -403,7 +403,7 @@ Pull from `references/funding-stage-unlocks.md`.
 
 ## Section 12 — Tactical idea bank
 
-**Purpose:** Cross-reference all 139 ideas from the `marketing-ideas` skill against AARRR stages, with client-specific status.
+**Purpose:** Cross-reference all 139 ideas from [ideas-by-category.md](ideas-by-category.md) against AARRR stages, with client-specific status.
 
 **Length:** Long — tables can easily total 150+ rows.
 
@@ -422,7 +422,7 @@ Explain the cross-reference: Sections 4–8 prescribe what's *being done*. This 
 
 ### 12.1 Acquisition ideas
 
-By status (Now / Q2 / Q3+ / Q4+ / Skip), tables of relevant marketing-ideas by number.
+By status (Now / Q2 / Q3+ / Q4+ / Skip), tables of relevant ideas by number.
 
 | # | Idea | Client note |
 |---|---|---|
@@ -451,7 +451,7 @@ Use `references/idea-cross-reference.md` as the source-of-truth mapping. Apply c
 
 ### Measurement — the metrics that matter
 
-**North star (proposed):** One metric that captures the business-model thesis. For Quietude it was blended-LTV-to-blended-CAC; for a B2B SaaS it might be NRR × NPS; for a marketplace, take-rate × monthly transacting users. Make it specific to the company.
+**North star (proposed):** One metric that captures the business-model thesis. For a store it might be contribution per order after ads; for a B2B SaaS it might be NRR × NPS; for a marketplace, take-rate × monthly transacting users. Make it specific to the company.
 
 **Leading indicators by AARRR stage:** Table:
 
@@ -503,7 +503,7 @@ Ranked by impact. Each is: name + impact + what's blocked.
 
 ## Per-section heuristics for "is this section done?"
 
-- **Section 1** — A non-Quietude reader could understand the company's growth thesis from this alone.
+- **Section 1** — A reader outside the company could understand the company's growth thesis from this alone.
 - **Section 2** — Brand voice rules are explicit enough that any new copywriter could follow them.
 - **Section 3** — All "in-flight" items have an owner and a blocker named.
 - **Sections 4–8** — Each move names a tool or skill and an owner (Customer.io MCP / Stripe MCP / Ahrefs / etc.).

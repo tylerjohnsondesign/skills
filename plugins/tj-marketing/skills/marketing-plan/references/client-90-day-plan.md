@@ -2,6 +2,8 @@
 
 The default. One document a client reads in ten minutes and an agency can start on Monday. Target 1,500-2,500 words.
 
+A finished one to compare with: [example-store.md](example-store.md).
+
 ## Short intake
 
 Pull what you can. Ask for the rest, in one round.

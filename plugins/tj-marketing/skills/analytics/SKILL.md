@@ -1,9 +1,10 @@
 ---
 name: analytics
-description: "Sets up, audits and debugs tracking: the WooCommerce GA4 purchase funnel, GTM, events, UTMs, consent, server-side purchases, and route-change tracking in Laravel and React apps. Use when numbers don't match, purchases double count, revenue looks wrong, or someone asks what to track, how to name events, or whether a metric is calculated right. For organic traffic drops, use seo-audit."
+description: "Sets up, audits and debugs tracking: the WooCommerce GA4 purchase funnel, GTM, events, UTMs, consent, server-side purchases, and route changes in Laravel and React apps. Has a quick health check and a one-page monthly client report. Use when numbers don't match, purchases double count, revenue looks wrong, or someone asks what to track, whether tracking works, or for a client's monthly numbers. For organic traffic drops, use seo-audit."
+argument-hint: "[problem] | check [site] | report [client, month]"
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "analytics from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
 ---
 
@@ -14,6 +15,14 @@ If the purchase event is wrong, every report built on it is wrong. Fix that firs
 ## Who this is for
 
 Default: agency work for a client, usually a WooCommerce store or a service business on WordPress. Read `.agents/brands/<slug>/product-marketing.md` first, then `.agents/product-marketing.md`, then the legacy `.claude/product-marketing.md`. If several clients exist and none was named, ask which. SaaS events stay in the event library for when they fit.
+
+## Pick the mode
+
+| Asked for | Do |
+|---|---|
+| `check`, "is tracking working?" | [health-check.md](references/health-check.md). Four checks, about a page of output |
+| `report`, monthly numbers for a client | [monthly-report.md](references/monthly-report.md). One page |
+| Setup, a full audit, or a problem to debug | Everything below |
 
 ## Start here
 
@@ -80,6 +89,8 @@ Four events cover most of it: `generate_lead` on confirmed form success (not but
 
 **Recommend from the stated goal,** not from what is easiest. Say what each option trades away.
 
+**Tracking code lives in a small site plugin, never the theme.** A theme switch or update silently deletes tracking in `functions.php` or `header.php`, and nobody notices until the report. One plugin per site, named for what it is, such as `client-slug-tracking`, with every snippet, hook and container ID in it. GTM can load from it, and tags inside GTM are fine. Found tracking in a theme? That is a finding. Move it, then remove the old copy in the same release so nothing counts twice. In Laravel or React, use one tracking module instead of calls spread through views.
+
 **No personal data.** No emails, names, phone numbers or addresses in events, URLs or UTMs. Check the order-received URL and search queries too.
 
 ## UTMs in short
@@ -143,4 +154,4 @@ Tools: GA4, GTM · Source of truth: WooCommerce orders · Updated: [date]
 
 ## Related skills
 
-`seo-audit` for organic performance. `ai-seo` for measuring AI-answer visibility. `marketing-loops` to run the tracking check on a schedule. `customer-research` for the why behind the numbers.
+`seo-audit` for organic performance. Its `ai` mode measures AI-answer visibility. `marketing-loops` to run the tracking check on a schedule. `customer-research` for the why behind the numbers.

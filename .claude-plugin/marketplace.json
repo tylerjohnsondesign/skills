@@ -11,7 +11,7 @@
     {
       "name": "tj-core",
       "source": "./plugins/tj-core",
-      "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer.",
+      "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer with a review command.",
       "category": "development"
     },
     {
@@ -23,7 +23,7 @@
     {
       "name": "tj-marketing",
       "source": "./plugins/tj-marketing",
-      "description": "SEO, analytics, content and marketing planning for agency clients: stores and service businesses.",
+      "description": "SEO and AI search, analytics, content and marketing planning for agency clients: stores and service businesses.",
       "category": "marketing"
     }
   ]

@@ -1,9 +1,9 @@
 ---
 name: marketing-loops
-description: "Sets up recurring marketing checks an agent runs on a schedule or trigger, each with a self-check, memory and a stop rule. Use when someone wants a weekly or daily automated check, or asks what a retainer should watch: broken checkout, feed errors, abandoned carts, review requests, SEO after plugin updates, rankings, ads. Built for WordPress/WooCommerce clients, plus Laravel and React apps. For one-off ideas, use marketing-ideas."
+description: "Sets up recurring marketing checks an agent runs on a schedule or trigger, each with a self-check, memory and a stop rule. Use when someone wants a weekly or daily automated check, or asks what a retainer should watch: broken checkout, feed errors, abandoned carts, review requests, SEO after plugin updates, rankings, ads. Built for WordPress/WooCommerce clients, plus Laravel and React apps. Offers to schedule a loop once it is approved. For one-off ideas, use marketing-plan."
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "marketing-loops from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
 ---
 
@@ -11,7 +11,7 @@ metadata:
 
 A loop is a job that runs on a cadence, checks one thing, and acts only when something is wrong or worth doing. Most runs should end with "checked, nothing to do." A loop that acts every time is chasing noise.
 
-Ideas are what to try once (`marketing-ideas`). Loops are what to keep doing.
+Ideas are what to try once (`marketing-plan`, `ideas` mode). Loops are what to keep doing.
 
 ## Who this is for
 
@@ -20,7 +20,7 @@ Default: agency retainers for a WooCommerce store or a service business.
 1. Read `.agents/brands/<slug>/product-marketing.md` first, then `.agents/product-marketing.md`, then the legacy `.claude/product-marketing.md`.
 2. Several clients exist and none was named? Ask which one.
 3. Keep each client's loop state in that client's own folder. Never mix them.
-4. SaaS loops (trials, onboarding, churn, upgrades) are in the full catalog for when they fit.
+4. App loops (trials, onboarding, churn) are in the full catalog for when they fit.
 
 ## Start with these ten
 
@@ -48,7 +48,7 @@ First for a store: checkout check, then plugin-update SEO check. First for a ser
 3. **Set the cadence** by how fast the signal moves.
 4. **Split the actions.** What runs alone, and what waits for a yes. See [references/loop-guardrails.md](references/loop-guardrails.md).
 5. **Dry run once.** Log what it would do. Act on nothing.
-6. **Schedule it**, and write down how to turn it off.
+6. **Get a yes, then offer to schedule it.** See [Scheduling](#scheduling). Write down how to turn it off.
 
 Running more than two or three? Read [references/loop-orchestration.md](references/loop-orchestration.md) so two loops never act on the same thing.
 
@@ -105,6 +105,10 @@ A standing yes needs three things in writing: which actions, which accounts, and
 
 ## Scheduling
 
+Once the spec and the dry run are approved, **offer to create the scheduled task yourself.** Ask one question with everything in it: what runs, how often, in which time zone, where it runs, what it may do alone, and where the result goes. "Want me to schedule the checkout check every day at 7am Eastern, read-only, with results here?"
+
+Approving the loop is not approving the schedule. Create it only after that yes. Then confirm it exists, show the next run time and say how to turn it off. If the tools here can't schedule, give the exact command instead and say it isn't running yet. A yes covers one loop.
+
 The loop body works anywhere. Only the trigger changes.
 
 - **Claude Code, this session:** `/loop` for self-paced checks.
@@ -118,11 +122,10 @@ Save the steps as a script when the check is mechanical. Use the agent for judgm
 ## Running a whole channel
 
 - **SEO:** [references/seo-operator.md](references/seo-operator.md) bundles the SEO loops under one schedule, shared memory and a one-screen weekly report.
-- **Outbound:** [references/outbound-operator.md](references/outbound-operator.md) covers signal sweeps, staged outreach and reply triage, for B2B clients with a message that already works.
 
 ## The full catalog
 
-[references/loop-catalog.md](references/loop-catalog.md) holds 61 loops: SEO & Content, Paid, Earned/Social/Partnerships, Outbound, Activation, Retention, Revenue, Referral & Advocacy, and Ongoing Ops. Much of it assumes a SaaS product, so swap in orders or leads where it says signups. The ten agency loops are separate from those 61.
+[references/loop-catalog.md](references/loop-catalog.md) holds 37 more: SEO and content, paid ads, social and links, app activation, retention, revenue, referrals and reviews, and ongoing checks. Where one says signups, read orders or leads. The ten above are separate.
 
 Nothing fits? Write a new one from [references/loop-template.md](references/loop-template.md).
 
@@ -131,8 +134,8 @@ Nothing fits? Write a new one from [references/loop-template.md](references/loop
 When you set up a loop, deliver:
 
 1. The filled nine-part spec, saved beside the client's loop state.
-2. The exact command or prompt to schedule.
-3. The dry-run result.
+2. The dry-run result.
+3. The offer to schedule it, or the confirmed task and its next run.
 4. How to turn it off.
 
 When a loop runs, report in this order: **broken**, **needs a yes**, **done**, **checked and fine** (one line). If a data source failed, say "not checked." Never report it as fine.
@@ -144,4 +147,4 @@ Don't call any of this "set it and forget it" or "autopilot." It's a checklist t
 - **analytics**: fix tracking first. Every loop reads from it.
 - **seo-audit**: the loop found a problem and you need the diagnosis.
 - **marketing-plan**: decide which loops belong in the retainer.
-- **marketing-ideas**: what to try once before it earns a loop.
+  Its `ideas` mode has things to try once before they earn a loop.

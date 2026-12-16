@@ -43,4 +43,4 @@ You can't tag links that ChatGPT, Claude, Perplexity, Gemini, or Copilot put in 
 
 - Add a GA4 channel group rule that matches known assistant referrers and sources into an "AI assistants" channel, and update the list as new assistants appear.
 - Treat that channel as the floor. Assistant-driven visits that show up as direct or branded search can be most of the effect, and they won't carry the referrer.
-- For measuring the full effect (exposure, delayed visits, and longer attribution windows), see **ai-seo**.
+- For measuring the full effect (exposure, delayed visits, and longer attribution windows), see the AI search part of **seo-audit**.

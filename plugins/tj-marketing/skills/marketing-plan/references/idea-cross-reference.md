@@ -1,6 +1,6 @@
 # Idea Cross-Reference — 139 Marketing Ideas Mapped to AARRR
 
-The `marketing-ideas` skill catalogs 139 proven marketing tactics. This doc is the source-of-truth mapping: every idea assigned to a primary AARRR stage, with notes for when it's typically active and what category constraints apply.
+[ideas-by-category.md](ideas-by-category.md) lists 139 marketing tactics. This doc is the source-of-truth mapping: every idea assigned to a primary AARRR stage, with notes for when it's typically active and what category constraints apply.
 
 The plan's Section 12 ("Tactical idea bank") uses this mapping as the base, then layers client-specific filters: brand voice rules might skip some ideas; funding stage might shift Q-status; client category might rule out others.
 
@@ -14,8 +14,8 @@ The plan's Section 12 ("Tactical idea bank") uses this mapping as the base, then
 ## How to read this doc
 
 - **139 unique ideas, 144 entries.** Five ideas cross-cut multiple AARRR stages and appear under each stage they serve (#79 Early-Access Referrals, #86 Lifetime Deals, #91 In-App Upsells, #114 Moneyball Marketing, #117 Product Competitions). Each duplicate row carries a cross-cut note.
-- **"Entries" counts rows; idea IDs are unique.** Section header counts reflect rows in this doc, not unique ideas from `marketing-ideas`.
-- **Numbers correspond exactly to the `marketing-ideas` skill ordering.** If `marketing-ideas` reorders or expands, update this doc.
+- **"Entries" counts rows; idea IDs are unique.** Section header counts reflect rows in this doc, not unique ideas from the library.
+- **Numbers match [ideas-by-category.md](ideas-by-category.md) exactly.** If that list changes, update this doc.
 
 ## AARRR assignment for all 139 ideas
 
@@ -237,9 +237,9 @@ Use the "Typical stage available" column as the default. Shift earlier if client
 ### Step 4 — Write the client-specific note
 
 Every "Now / Q2 / Q3+" idea gets a one-line client-specific note. Examples:
-- For idea #11 Competitor Comparison Pages: "Quietude vs. Calm / Headspace / Brain.fm / Endel / Wavepaths — high-intent SERPs"
-- For idea #133 Investor Marketing: "Alex's seed raise — leverage angel backchannel for PR + intros"
-- For idea #15 Engineering as Marketing: "HRV interpretation guide; nervous system self-assessment; sound bath finder directory"
+- For idea #11 Competitor Comparison Pages: "Our cast iron kettle vs. the two enamel ones people compare it with, using our own photos"
+- For idea #77 Black Friday Promotions: "Plan in September. Teaware sets only, because tea margins cannot carry a discount"
+- For idea #15 Engineering as Marketing: "Steeping time calculator by tea type, linked to the teas it names"
 
 ### Step 5 — Sum the bank
 
@@ -260,13 +260,13 @@ After all five AARRR tables + skip list:
 
 ## How to maintain this doc
 
-If `marketing-ideas` adds new ideas (it's a living skill — the 139 may become 145 or 160 over time):
-1. Read [the marketing-ideas list](../../marketing-ideas/references/ideas-by-category.md)
+If the library grows past 139:
+1. Read [the ideas list](ideas-by-category.md)
 2. Assign each new idea to a primary AARRR stage using the rules above
 3. Add to this doc's tables
 4. Update SKILL.md's idea-count reference
 
 ## Sources
 
-- [marketing-ideas SKILL.md](../../marketing-ideas/SKILL.md)
-- [The 139 ideas](../../marketing-ideas/references/ideas-by-category.md)
+- [Ideas mode](ideas.md)
+- [The 139 ideas](ideas-by-category.md)

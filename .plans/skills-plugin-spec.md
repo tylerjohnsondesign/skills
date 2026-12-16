@@ -10,7 +10,7 @@ Skills collected from several authors, with no shared voice or stack, and no eas
 |---|---|---|
 | Branding | Tyler Johnson as maintainer, original credits kept | The repo is public and the licenses require it |
 | Structure | One marketplace, three plugins | Any one can be turned off per project to save context |
-| Overlap | Bundle impeccable, ui-ux-pro-max and frontend-design | One install covers everything |
+| Overlap | Bundle impeccable and frontend-design. ui-ux-pro-max dropped in version 2 | Two design skills are enough |
 | Voice | Blunt and brief, verdict first | |
 | Stack | Detect first, then assume WordPress with WooCommerce | Most of the work |
 | Taste | Bold and graphic with no brief. No gradients, glass or default display fonts. Calm admin and checkout | |
@@ -19,8 +19,18 @@ Skills collected from several authors, with no shared voice or stack, and no eas
 | Impeccable hooks | Left out | They fire on every edit, including backend work |
 | Marketing audience | Agency clients | |
 
+## Version 2
+Each skill was reviewed and changes were approved one by one.
+
+- **Removed:** ui-ux-pro-max, agentation, public-relations.
+- **Merged:** ai-seo into seo-audit, marketing-ideas into marketing-plan.
+- **Renamed:** ste to plain.
+- **New modes:** `animate review`, `better-ui store`, `seo-audit launch` and `ai`, `analytics check` and `report`, `marketing-plan ideas`, `marketing-psychology review`.
+- **New command:** `/tj-core:review`.
+- **New house rules:** finish with a plain summary, and point to the plugins that are switched off.
+
 ## Out of scope
-Commands, more agents, the marketing skills not in the original set, and automatic upstream updates.
+More agents, the marketing skills not in the original set, and automatic upstream updates.
 
 ## Acceptance checks
 - [x] `claude plugin validate --strict` passes for the marketplace and each plugin

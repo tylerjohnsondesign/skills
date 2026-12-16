@@ -8,7 +8,20 @@ Give advice without executing commands; the menu below is only for bare invocati
 
 Read this when the user invokes `/impeccable` with no argument. They are asking "what should I do?" Make the menu context-aware instead of static.
 
-Setup has already run `impeccable context`. If that reported `NO_PRODUCT_MD`, lead the menu with `/impeccable init` (one line on why) and show the rest below; never silently jump into init. Otherwise run `"<skill-base-dir>/scripts/impeccable" signals` once, lead with the **2-3 highest-value next commands** (one-line reason each from signals), then show the full menu by category: Build (`shape`, `init`, `document`, `extract`; `craft` deprecated), Evaluate (`critique`, `audit`), Refine (`polish`, `bolder`, `quieter`, `distill`, `harden`, `onboard`), Enhance (`animate`, `colorize`, `typeset`, `layout`, `delight`, `overdrive`), Fix (`clarify`, `adapt`, `optimize`), Iterate (`live`, `generate`). **Never auto-run a command; wait for confirmation.**
+Setup has already run `impeccable context`. If that reported `NO_PRODUCT_MD`, lead with `/impeccable init` (one line on why) and show the short menu below it; never silently jump into init. Otherwise run `"<skill-base-dir>/scripts/impeccable" signals` once, lead with the **2-3 highest-value next commands** (one-line reason each from signals), then show the short menu. **Never auto-run a command; wait for confirmation.**
+
+**The short menu.** Always these six, in this order, one line each:
+
+| Command | Use it to |
+|---|---|
+| `critique` | Get a scored design review of a page |
+| `audit` | Check accessibility, speed and responsiveness |
+| `polish` | Do the final pass before shipping |
+| `shape` | Plan a new page before any code |
+| `adapt` | Fix it on phones and other sizes |
+| `clarify` | Rewrite labels, errors and interface copy |
+
+End with one line: "17 more commands. Say `all` to see them." Show the rest only when asked, by category: Build (`shape`, `init`, `document`, `extract`; `craft` deprecated), Evaluate (`critique`, `audit`), Refine (`polish`, `bolder`, `quieter`, `distill`, `harden`, `onboard`), Enhance (`animate`, `colorize`, `typeset`, `layout`, `delight`, `overdrive`), Fix (`clarify`, `adapt`, `optimize`), Iterate (`live`, `generate`). A signal below can still put a command outside the six in the 2-3 picks.
 
 Reason over the signals; there is no score to obey:
 

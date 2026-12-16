@@ -35,7 +35,7 @@ Match each rule to the loops it governs:
 - **CAN-SPAM / CASL (email/SMS loops — lifecycle, re-engagement, churn, trial, dunning, referral)**: honor unsubscribes immediately and permanently; include a working unsubscribe + physical address; identify the sender; don't email/text without a lawful basis or consent; scrub against suppression every send.
 - **GDPR / CCPA (any loop touching personal data)**: process on a lawful basis; get consent for EU marketing; honor deletion and opt-out requests; minimize data pulled and retained; don't repurpose data beyond its collected purpose.
 - **FTC (review-and-UGC-harvest, referral, social)**: disclose material connections and incentives (#ad, "I was compensated"); only use testimonials with permission; no fabricated or cherry-picked-to-mislead claims.
-- **Platform ToS (social-listening, community-engagement, review-site-management, scraping-based loops)**: respect rate limits and automation rules; follow review-platform response policies; don't scrape or auto-act where prohibited.
+- **Platform ToS (social-listening, review-and-UGC-harvest, scraping-based loops)**: respect rate limits and automation rules; follow review-platform response policies; don't scrape or auto-act where prohibited.
 
 When a loop can't confirm consent, permission, or ToS-compatibility, its stop condition is **don't act** — stage for a human instead.
 
@@ -50,7 +50,6 @@ When a loop can't confirm consent, permission, or ToS-compatibility, its stop co
 These never run fully autonomously — route to a human regardless of authorization:
 
 - Negative or crisis brand mentions; responses to complaints or legal/medical/financial-sensitive issues.
-- Newsjacking angles (see the veto list in the catalog) — human approval before any pitch/post.
 - High-value or strategic accounts (enterprise, at-risk logos).
 - Anomalies in **revenue** or **ad spend** — flag immediately, don't self-correct.
 - Anything that would delete data or contact a large audience at once.

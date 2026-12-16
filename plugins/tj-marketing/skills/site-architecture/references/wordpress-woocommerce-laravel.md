@@ -143,13 +143,6 @@ One row per old URL. Keep it in the repo or a sheet the client can open.
 | React, static host | The host's redirect file or config. Never a client-side redirect |
 | Any | Nginx, Apache, or the CDN when there are many, or when the old system is going away |
 
-**Test before launch:** request every old URL on staging and check status, destination, and hop count.
+**Export and test:** the CSV format, ready rules for Nginx, `.htaccess` and redirect plugins, and the test script are in [redirect-exports.md](redirect-exports.md).
 
-```bash
-while IFS=, read -r old new; do
-  printf '%s -> ' "$old"
-  curl -s -o /dev/null -L --max-redirs 5 -w '%{num_redirects} hop(s), %{http_code}, %{url_effective}\n' "https://staging.example.com$old"
-done < redirects.csv
-```
-
-Anything that isn't one hop, 200, and the expected URL gets fixed before the switch.
+Anything that isn't one hop, 200, and the expected URL gets fixed before the switch. Removed URLs should answer 410.

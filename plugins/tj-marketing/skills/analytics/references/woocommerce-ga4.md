@@ -64,7 +64,7 @@ add_action( 'woocommerce_thankyou', function ( $order_id ) {
 Know its limits before shipping it:
 - The flag means "we printed it", not "GA4 received it". A blocked script still sets the flag.
 - `is_paid()` skips bank transfer, check and similar orders, and gateways that confirm payment later by webhook. If those matter, use the server-side route below.
-- It is a pattern, not a drop-in. Adapt it, put it in a small plugin or child theme, and test it.
+- It is a pattern, not a drop-in. Adapt it, put it in the site's small tracking plugin, never the theme, and test it.
 
 ## 3. Classic or block checkout
 

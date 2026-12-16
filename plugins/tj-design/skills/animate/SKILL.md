@@ -1,16 +1,16 @@
 ---
 name: animate
-description: "Builds an animation from scratch and writes the code: decides whether it should move at all, then the tool, properties, curve, duration, interruption and exit. Use when asked to animate something, add motion or a transition, or make a component feel alive in WordPress, WooCommerce, Laravel (Blade, Livewire, Alpine) or React."
-argument-hint: "[what to animate]"
+description: "Builds an animation from scratch and writes the code: decides whether it should move at all, then the tool, properties, curve, duration, interruption and exit. Use when asked to animate something, add motion or a transition, or make a component feel alive, and to review the motion a site already has. WordPress, WooCommerce, Laravel (Blade, Livewire, Alpine) and React."
+argument-hint: "[what to animate] | review [page or files]"
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "animate by Emil Kowalski (MIT), modified by Tyler Johnson"
 ---
 
 # Animate
 
-Turn a request for motion into code that survives a strict review. One job. Not an audit of existing motion.
+Turn a request for motion into code that survives a strict review. Asked to review existing motion? Go to [Review mode](#review-mode).
 
 If invoked with no request, reply with one line: "What should move, and how often will people see it?"
 
@@ -145,6 +145,25 @@ Reduced motion means gentler, not zero. Keep opacity and color. Drop movement, s
 ## Recipes
 
 [RECIPES.md](RECIPES.md) has button press, dropdown, tooltip, modal, drawer, toast, accordion, stagger, hold to confirm, tabs, scroll reveal and drag to dismiss. [STACKS.md](STACKS.md) has WordPress, WooCommerce, Alpine and Livewire. If the request matches one, start there.
+
+## Review mode
+
+For `review`, or any question about motion that already exists. It changes nothing.
+
+1. **Find it all.** Search for `transition`, `animation`, `@keyframes`, `animate(`, `.fadeIn`, `.slideToggle`, `x-transition`, `<motion.`, and libraries such as GSAP or AOS. Include motion added by the theme, page builder and plugins. Look at the running page if you can.
+2. **Judge each one** against steps 1 to 7 and the Never ship table. How often is it seen? What is it for?
+3. **Give every one a verdict.** No "consider".
+
+| Verdict | Means |
+|---|---|
+| **Cut** | Fails step 1 or 2, slows down buying, or repeats on every section |
+| **Fix** | Earns its place, built wrong. Give the exact new value |
+| **Keep** | Leave it alone |
+
+| Motion | Where | Seen | Verdict | Change |
+|---|---|---|---|---|
+
+Cuts first, then fixes, then one line listing what to keep. `Where` is `path/to/file:line`. Open with the count: "14 found. Cut 8, fix 4, keep 2." If motion comes from a plugin, name its setting or the theme override, never the plugin's own file. End by asking which changes to make.
 
 ## Never ship
 

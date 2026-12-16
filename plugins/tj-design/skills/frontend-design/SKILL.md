@@ -5,7 +5,7 @@ argument-hint: "[what to design]"
 license: Complete terms in LICENSE.txt
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "frontend-design by Anthropic (Apache-2.0), modified by Tyler Johnson"
 ---
 
@@ -35,6 +35,15 @@ Not in the brief? Check the site, the product data and project docs. Then propos
 A clever checkout loses money. Do not design one.
 
 ## 3. Choose a direction
+
+**Does the site already have a look? Extend it.** This applies to any new page, section or component on a live site, and the bold defaults below do not. Before designing, read what is there:
+
+- `theme.json`, the Tailwind config, CSS variables or the main stylesheet: colors, fonts, sizes, spacing, radius.
+- Two or three real pages, rendered: how headings, buttons, cards and photos are treated.
+
+List what you found in a few lines and build from it. Reuse its tokens and components. Add a new color or font only when nothing there can do the job, and say so. If the look is the problem, say that and ask before you replace it.
+
+**New site, or an approved redesign? Use the rest of this section.**
 
 **The brief wins.** Follow its words exactly, including when it asks for something on the never list.
 
@@ -73,9 +82,15 @@ Write it short:
 - **Layout:** one sentence and an ASCII wireframe for desktop and mobile. State the alignment.
 - **The idea:** one line on what someone will remember.
 
-Then test it: would you have produced this for any similar client? If yes, change that part and say what changed. Show the plan before building a full page. For a single component, just build.
+Then test it: would you have produced this for any similar client? If yes, change that part and say what changed.
+
+**For a full page on a new site or redesign, show two directions and stop.** Keep each to about six lines: the idea, colors, type, the first screen in one sentence, and what it risks. They must differ in idea, not only in color. If one swap turns A into B, they are the same direction. Say which you would pick and why, then wait for a choice before building.
+
+On an existing site, show one plan that extends what is there. For a single component, just build.
 
 ## 5. Build it in the right place
+
+On WordPress, read [references/wordpress.md](references/wordpress.md) before building. On a store, read [references/woocommerce.md](references/woocommerce.md) too.
 
 | Stack | Tokens | Structure |
 |---|---|---|

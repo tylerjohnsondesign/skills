@@ -1,6 +1,6 @@
 # Agency Loops
 
-Ten loops for client retainers. Same nine parts as the [full catalog](loop-catalog.md), and not counted in its 61.
+Ten loops for client retainers. Same nine parts as the [full catalog](loop-catalog.md), and not counted in its 37.
 
 Two rules for all of them:
 - State lives in `.agents/brands/<slug>/loops/`, one file per loop per client.
@@ -168,4 +168,4 @@ Two rules for all of them:
 - **Self-check**: Do store and GA4 totals differ more than usual? Find out why before sending. Are refunds taken out? Don't claim credit for a season.
 - **State / idempotency**: One report per month. Store the numbers so later comparisons don't shift.
 - **Stop / bail-out**: A source failed: send nothing and say which one. A person reads it before the client does.
-- **Output**: One page: result, what we did, what we learned, the decision we need. Write it for the client, with no jargon.
+- **Output**: One page: result, what we did, what we learned, the decision we need. Write it for the client, with no jargon. Use the monthly report template in the `analytics` skill.

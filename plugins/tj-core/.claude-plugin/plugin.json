@@ -1,7 +1,7 @@
 {
   "name": "tj-core",
-  "version": "1.0.0",
-  "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer.",
+  "version": "2.0.0",
+  "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer with a review command.",
   "author": {
     "name": "Tyler Johnson",
     "url": "https://github.com/tylerjohnsondesign"

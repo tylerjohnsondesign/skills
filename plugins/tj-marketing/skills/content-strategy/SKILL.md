@@ -3,7 +3,7 @@ name: content-strategy
 description: "Plans what content a client should publish and in what order: buying guides, category copy, local service pages, topic clusters and calendars, scored by expected revenue per page and sized to the hours available. Use for content plans, topic priorities, keyword-to-page mapping, or why posts bring traffic but no customers. Covers WordPress, WooCommerce and app sites. For technical or on-page problems use seo-audit; for hundreds of templated pages use programmatic-seo."
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "content-strategy from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
 ---
 
@@ -24,6 +24,27 @@ Find these out. Check the site, sitemap and Search Console export before asking.
 3. **What exists.** Page count, what ranks, what converts, what has been dead for a year.
 4. **What customers ask** before buying, in their words. Nothing to go on? Run `customer-research`.
 5. **Who the real search competitors are.** For a store that is often Amazon, marketplaces and publishers, not the shop down the road.
+
+## Check what exists first
+
+**No new topics until this is done.** List every published post, page, category and product guide, from the sitemap, WP-CLI or an export. Add 12 months of Search Console clicks and impressions if you have them. Then give each post one verdict:
+
+| Verdict | When | Do |
+|---|---|---|
+| **Keep** | Ranks or sells, still accurate | Leave it |
+| **Update** | Has impressions or links, but is dated, thin or on page two | Same URL, better page |
+| **Merge** | Two or more answer the same question | Best URL wins. Move the good parts, 301 the rest |
+| **Delete** | No clicks, links, sales use or reason to exist for 12 months | 410, or 301 if a close match exists |
+
+| URL | Topic | Clicks 12m | Links | Verdict | Into or why |
+|---|---|---|---|---|---|
+
+- Check links, season and sales use before calling anything dead. A Christmas guide looks dead in June.
+- No Search Console? Judge on accuracy and overlap, and don't recommend deleting on a guess.
+- Over about 200 posts: verdict the top 50 by impressions, then group the rest.
+- Deleting and redirecting on a live site needs a yes.
+
+**Then test every new idea against the list.** If a page already covers it, the idea becomes an update.
 
 ## Fix before you write
 
@@ -167,14 +188,16 @@ For stores, the first three moves: link it from the matching category and produc
 ## Output
 
 1. **Verdict.** What to do first and why, in two sentences.
-2. **Fix list.** Existing pages, ranked.
-3. **New pages.** The scored table, cut at the hours line.
-4. **Cluster map.** Which page links to which.
-5. **90-day calendar.** Piece, owner, hours, publish date, how it gets distributed.
-6. **Assumptions.** Every guessed number in one list.
+2. **What exists.** The inventory table, with counts: keep, update, merge, delete.
+3. **Fix list.** Existing pages, ranked.
+4. **New pages.** The scored table, cut at the hours line.
+5. **Three briefs.** Ready to write, for the top three topics, updates included. Use [references/brief-template.md](references/brief-template.md). Save each as its own file.
+6. **Cluster map.** Which page links to which.
+7. **90-day calendar.** Piece, owner, hours, publish date, how it gets distributed.
+8. **Assumptions.** Every guessed number in one list.
 
 Judge it at 90 days on rankings, assisted revenue or leads, and hours actually spent. Not on posts published.
 
 ## Related skills
 
-`customer-research` for questions and wording. `seo-audit` for problems on existing pages. `ai-seo` for getting cited in AI answers. `programmatic-seo` for page sets built from data. `site-architecture` for structure. `marketing-plan` when content is only one part of the plan.
+`customer-research` for questions and wording. `seo-audit` for problems on existing pages, and its `ai` mode for getting cited in AI answers. `programmatic-seo` for page sets built from data. `site-architecture` for structure. `marketing-plan` when content is only one part of the plan.

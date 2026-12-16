@@ -31,17 +31,14 @@ Only these skills are installed. Anything else in the plan is work for a named p
 | `product-marketing` | Foundation | Positioning, ICP and voice. Run first; every section reads it |
 | `customer-research` | Foundation | Current state and ICP from orders, reviews, interviews, surveys |
 | `analytics` | All | Tracking and funnel numbers. Nothing else is trustworthy without it |
-| `seo-audit` | Acquisition | Technical, on-page and local SEO health |
-| `ai-seo` | Acquisition | Getting cited and recommended in AI answers |
+| `seo-audit` | Acquisition | Technical, on-page and local SEO health, launch checks, and being cited in AI answers |
 | `programmatic-seo` | Acquisition | Location, comparison and attribute pages at scale |
 | `content-strategy` | Acquisition | Topics, pillars, calendar |
 | `site-architecture` | Acquisition, Activation | Page hierarchy, navigation, URLs, migrations |
-| `public-relations` | Acquisition, Referral | Press, podcasts, client stories |
 | `marketing-psychology` | Activation, Revenue | Product, cart, checkout and pricing page decisions |
 | `marketing-loops` | Retention, Ops | Recurring checks that keep the plan alive after week 12 |
-| `marketing-ideas` | All | The 139-idea library behind Section 12 |
 
-Work with no skill behind it, so it needs an owner named in the plan: paid ads, email flows, social posting, copywriting, referral program setup, pricing decisions, A/B test execution.
+Work with no skill behind it, so it needs an owner named in the plan: press outreach, paid ads, email flows, social posting, copywriting, referral program setup, pricing decisions, A/B test execution.
 
 ## MCPs and APIs mapped to AARRR
 

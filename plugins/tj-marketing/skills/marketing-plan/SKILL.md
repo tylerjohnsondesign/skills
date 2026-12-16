@@ -1,10 +1,11 @@
 ---
 name: marketing-plan
-description: "Writes a marketing plan a client can act on: a 90-day plan by default, a full 12-month plan on request. Use when someone needs channels, budget, owners and goals in one document, or asks how to sequence several initiatives with a fixed team and budget. Built for WooCommerce stores and service businesses, with a SaaS mode for funded apps. Run product-marketing first if positioning is unclear. For loose ideas, use marketing-ideas."
+description: "Writes a marketing plan a client can act on: a 90-day plan by default, a full 12-month plan on request. Use when someone needs channels, budget, owners and goals in one document, or to sequence several initiatives. Built for WooCommerce stores and service businesses, with a SaaS mode for funded apps. Also picks 3-5 ideas from a library of 139 when someone asks what to try next or how to get more orders or leads. Run product-marketing first if positioning is unclear."
+argument-hint: "[client or goal] | ideas [goal]"
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
-  based-on: "marketing-plan from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
+  version: "2.0.0"
+  based-on: "marketing-plan and marketing-ideas from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
 ---
 
 # Marketing Plan
@@ -23,6 +24,8 @@ The client is the reader. Write in their words, not in agency language.
 
 ## Pick the mode
 
+**Wants something to try, not a plan?** That is `ideas` mode. Read [ideas.md](references/ideas.md), give 3-5 ranked picks, and stop there. "What should we try next?" and "how do we get more orders with no budget?" are ideas. "What's our plan for the quarter?" is a plan.
+
 | | 90-day plan (default) | 12-month plan |
 |---|---|---|
 | **Use when** | Retainer kickoff, quarterly planning, "what should we do?" | They asked for a year, a board or investors will read it, or there are several channels and a team |
@@ -39,7 +42,7 @@ Don't offer the long one because it looks more impressive. Say which mode you pi
 
 When it's off, leave ARR, funding rounds, paywalls and NRR out of the plan.
 
-**Don't use this skill** for one channel (`seo-audit`, `content-strategy`, `public-relations`) or for ideas with no commitment (`marketing-ideas`).
+**Don't use this skill** for one channel (`seo-audit`, `content-strategy`).
 
 ## Workflow
 
@@ -118,7 +121,7 @@ Thirteen sections. Draft 2 to 13 in order, then write 1 last.
 9. **90-day roadmap**: Unblock (1-2), Foundation (3-4), Velocity (5-8), Compound (9-12)
 10. **12-month outlook**: quarter by quarter, tied to budget tiers, or funding stage when the SaaS switch is on
 11. **Operations stack**: skills, tools and people per stage
-12. **Idea bank**: all 139 ideas from `marketing-ideas`, each Now / Q2 / Q3+ / Q4+ / Skip
+12. **Idea bank**: all 139 from the [ideas library](references/ideas-by-category.md), each Now / Q2 / Q3+ / Q4+ / Skip
 13. **Measurement, RACI, open decisions, appendix**
 
 Every action is tagged with its AARRR stage. Brand and content serve all five, so they aren't a stage.
@@ -134,7 +137,9 @@ Every action is tagged with its AARRR stage. Brand and content serve all five, s
 | [ops-stack-mapping.md](references/ops-stack-mapping.md) | Section 11 |
 | [idea-cross-reference.md](references/idea-cross-reference.md) | Section 12 |
 | [quality-bar.md](references/quality-bar.md) | The final check |
-| [example-quietude.md](references/example-quietude.md) | One finished example. Copy its specificity, not its channels or numbers |
+| [ideas-by-category.md](references/ideas-by-category.md), [guerrilla-marketing.md](references/guerrilla-marketing.md) | The 139 ideas, and offline tactics |
+
+**A finished example:** [example-store.md](references/example-store.md) is a 90-day plan for a made-up WooCommerce store. Copy how specific it is, not its numbers.
 
 Dense, not padded. If a section has nothing to say, write one honest line and move on.
 
@@ -164,6 +169,6 @@ The plan is the file. In chat, give:
 
 - **product-marketing**, **customer-research**: the inputs are weak.
 - **analytics**: question 1 was a "no."
-- **seo-audit**, **ai-seo**, **programmatic-seo**, **content-strategy**, **site-architecture**, **public-relations**: the deep work inside a bet.
+- **seo-audit**, **programmatic-seo**, **content-strategy**, **site-architecture**: the deep work inside a bet.
 - **marketing-psychology**: pages that don't convert.
 - **marketing-loops**: what keeps running after day 90.

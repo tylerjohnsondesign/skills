@@ -53,7 +53,7 @@ The 13-section plan structure stays consistent across client types. What changes
 - Tier upgrades, seat expansion, usage-based add-ons
 
 ### Skills emphasis
-- `programmatic-seo`, `seo-audit`, `ai-seo`, `content-strategy`
+- `programmatic-seo`, `seo-audit`, `content-strategy`
 - Other work: outbound, LinkedIn and Google ads, trial nurture email, tier optimization
 
 ### Tier-1 budget priority
@@ -118,7 +118,7 @@ The 13-section plan structure stays consistent across client types. What changes
 ## Archetype 3 — Hybrid Hardware + Software
 
 ### Core characteristics
-- Physical product + software companion (e.g., Quietude's eye mask + app)
+- Physical product + software companion (e.g., a sleep mask with an app)
 - Hardware as a distribution wedge (lower price, easier first purchase)
 - Software as the LTV (recurring revenue)
 - Blended CAC across both surfaces
@@ -298,7 +298,7 @@ The 13-section plan structure stays consistent across client types. What changes
 
 ### Skills emphasis
 - Light traditional marketing
-- Heavy `product-marketing` and `public-relations`
+- Heavy `product-marketing`, and press outreach run by a named person
 - Direct outreach to specific researchers / practitioners, sales material, investor marketing
 
 ### Tier-1 budget priority
@@ -386,9 +386,9 @@ The 13-section plan structure stays consistent across client types. What changes
 
 When you start drafting Sections 4–8 (AARRR), identify the client's archetype (or hybrid if applicable) and lean into the patterns above.
 
-**Hybrid cases are common.** Quietude is "Hybrid hardware + software" with significant overlap to "Deep-tech / scientific / clinical" (because of the peer-reviewed study + clinical positioning). The plan blends emphases from both archetypes.
+**Hybrid cases are common.** A sleep mask with an app is "Hybrid hardware + software" with overlap to "Deep-tech / scientific / clinical" if it makes health claims. The plan blends emphases from both archetypes.
 
-When in doubt, lead with the archetype that best fits the *primary monetization model*. Quietude's primary monetization is software subscription (with hardware as the wedge), so the D2C consumer app + hardware-hybrid patterns dominate, with deep-tech credibility moves layered in.
+When in doubt, lead with the archetype that best fits the *primary monetization model*. If the money is in the subscription and the hardware only opens the door, the consumer app patterns lead.
 
 ## When the client doesn't fit cleanly
 

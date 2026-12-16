@@ -3,7 +3,7 @@ name: site-architecture
 description: "Plans or restructures a website: which pages it needs, hierarchy, navigation, URLs, internal links, and redirect maps for migrations. Covers WordPress permalinks and taxonomies, WooCommerce categories vs tags vs attributes, Laravel routes and React apps. Use when asking where something belongs, changing URLs, or moving platforms. Not XML sitemaps (seo-audit) or choosing topics (content-strategy)."
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "site-architecture from coreyhaines31/marketingskills (MIT), modified by Tyler Johnson"
 ---
 
@@ -128,7 +128,7 @@ Don't change URLs during a redesign unless the gain is worth the risk. If you mu
 4. Update internal links to the new URLs
 5. Watch 404s daily for two weeks
 
-The redirect map format and per-stack setup are in [wordpress-woocommerce-laravel.md](references/wordpress-woocommerce-laravel.md#redirect-map). Platform choice, reverse proxies, and the full migration checklist are in [platforms-and-migration.md](references/platforms-and-migration.md).
+**Export it, don't just describe it.** Save `redirects.csv` plus one rules file for where the client's redirects will live: Nginx, `.htaccess` or a redirect plugin. Formats are in [redirect-exports.md](references/redirect-exports.md). Map rules and per-stack setup are in [wordpress-woocommerce-laravel.md](references/wordpress-woocommerce-laravel.md#redirect-map). Platform choice, reverse proxies, and the full migration checklist are in [platforms-and-migration.md](references/platforms-and-migration.md).
 
 Launching redirects or changing permalinks on a live site needs explicit approval. Say what could break first.
 
@@ -145,7 +145,7 @@ Launching redirects or changing permalinks on a live site needs explicit approva
 
 4. **Navigation:** header in order, footer columns, mobile menu, breadcrumbs.
 5. **Link plan:** hubs, spokes, and the specific links to add.
-6. **Redirect map,** if any URL changes.
+6. **Redirect map,** if any URL changes: `redirects.csv`, the rules file, and the test result.
 7. **Cut list:** pages to merge, redirect, or delete, with the reason. Restructures that only add pages are half done.
 
 Add a Mermaid diagram when a client will look at it. Templates: [mermaid-templates.md](references/mermaid-templates.md).
@@ -154,5 +154,5 @@ Add a Mermaid diagram when a client will look at it. Templates: [mermaid-templat
 
 - **content-strategy:** what to publish inside the structure
 - **programmatic-seo:** a section with hundreds of similar pages
-- **seo-audit:** indexing, canonicals, sitemaps, or a migration that lost traffic
+- **seo-audit:** its `launch` checks before and after the switch, indexing, canonicals, sitemaps, or a migration that lost traffic
 - **product-marketing:** nobody can say who the customer is, so the structure can't be decided

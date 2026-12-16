@@ -15,24 +15,23 @@ Inside a session, use `/plugin marketplace add` and `/plugin install` instead. S
 
 ## What is in it
 
-**tj-core** – loads my house rules when a session starts: blunt voice, stack detection, interview first, prove it works, smallest change, ask before commit or deploy.
+**tj-core** – loads my house rules when a session starts: blunt voice, stack detection, interview first, prove it works, smallest change, ask before commit or deploy, finish with a plain summary.
 
 | | |
 |---|---|
-| `/tj-core:interview` | Asks the questions that matter, then writes a spec to `.plans/` |
-| `/tj-core:ste` | Explains technical work for a client, project manager or developer |
-| `code-reviewer` agent | Read-only review with rules for each stack |
+| `/tj-core:interview` | Asks the questions that matter, then writes a spec to `.plans/`, plus a question list for the client |
+| `/tj-core:plain` | Explains technical work for a client, project manager or developer. With no text, explains the current changes |
+| `/tj-core:review` | Runs the reviewer on the current changes |
+| `code-reviewer` agent | Review with rules for each stack. Checks the spec, can run the project's linters and tests, never edits |
 
 **tj-design**
 
 | | |
 |---|---|
-| `/tj-design:frontend-design` | Sets a distinct visual direction and builds it |
+| `/tj-design:frontend-design` | Two directions to pick from, then builds one. Extends the look a site already has |
 | `/tj-design:impeccable` | Full design workflow with commands: shape, critique, audit, polish and more. Brings 5 agents |
-| `/tj-design:ui-ux-pro-max` | Searchable palettes, fonts, UX rules and stack guidelines. Needs Python 3 |
-| `/tj-design:animate` | Builds one animation, or talks you out of it |
-| `/tj-design:better-ui` | Final polish on surfaces, icons and motion |
-| `/tj-design:agentation` | Adds a visual feedback toolbar to a React app |
+| `/tj-design:animate` | Builds one animation, or talks you out of it. `review` judges the motion already there |
+| `/tj-design:better-ui` | Final polish on surfaces, icons and motion. `store` walks category to checkout |
 
 **tj-marketing** – written for agency clients: stores and service businesses.
 
@@ -40,22 +39,22 @@ Inside a session, use `/plugin marketplace add` and `/plugin install` instead. S
 |---|---|
 | `/tj-marketing:product-marketing` | Client context file. Run this first |
 | `/tj-marketing:customer-research` | What customers think, starting with store data |
-| `/tj-marketing:marketing-plan` | 90-day client plan, or 12 months on request |
-| `/tj-marketing:marketing-ideas` | 139 tactics, filtered to the client |
+| `/tj-marketing:marketing-plan` | 90-day client plan, or 12 months on request. `ideas` picks from 139 tactics |
 | `/tj-marketing:marketing-loops` | Recurring checks for retainers |
-| `/tj-marketing:marketing-psychology` | Why buyers hesitate, page by page |
-| `/tj-marketing:content-strategy` | What to publish, sized to the hours available |
-| `/tj-marketing:public-relations` | Local and trade press |
-| `/tj-marketing:seo-audit` | Why it is not ranking, and where to fix it |
-| `/tj-marketing:ai-seo` | Getting cited in AI answers |
-| `/tj-marketing:programmatic-seo` | Pages at scale that are not thin |
-| `/tj-marketing:site-architecture` | Structure, URLs, navigation, migrations |
-| `/tj-marketing:analytics` | Tracking you can trust, starting with the purchase funnel |
+| `/tj-marketing:marketing-psychology` | Why buyers hesitate. `review` gives five fixes with the exact words |
+| `/tj-marketing:content-strategy` | What to keep, fix and publish, with three ready briefs |
+| `/tj-marketing:seo-audit` | Why it is not ranking, and where to fix it. `launch` for go-live checks, `ai` for AI answers |
+| `/tj-marketing:programmatic-seo` | Pages at scale that are not thin, starting with 10 |
+| `/tj-marketing:site-architecture` | Structure, URLs, navigation, migrations, redirect files |
+| `/tj-marketing:analytics` | Tracking you can trust. `check` for a quick test, `report` for the client's month |
 
-## Turn one off for a project
+## Turn one on or off for a project
+
+I keep `tj-core` on everywhere and the other two off until a project needs them.
 
 ```
-claude plugin disable tj-marketing@tylerjohnson --scope project
+claude plugin enable tj-design@tylerjohnson --scope project
+claude plugin disable tj-design@tylerjohnson --scope project
 ```
 
 Every enabled skill costs a little context in every session.
@@ -65,6 +64,8 @@ Every enabled skill costs a little context in every session.
 ```
 claude plugin marketplace update tylerjohnson
 claude plugin update tj-core@tylerjohnson
+claude plugin update tj-design@tylerjohnson
+claude plugin update tj-marketing@tylerjohnson
 ```
 
 ## Add something

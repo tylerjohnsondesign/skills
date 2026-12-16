@@ -5,7 +5,7 @@ argument-hint: "[what you want to build]"
 allowed-tools: AskUserQuestion, Read, Grep, Glob, Write, Agent
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
 ---
 
 # Interview
@@ -52,6 +52,8 @@ Load [references/question-banks.md](references/question-banks.md) for the detect
 
 Stop when you could hand the spec to another developer and they would have no blocking question. A small feature takes 1–2 rounds, a large one 4–6. Do not pad.
 
+**Questions only the client can answer.** Do not guess these and do not stall on them. Collect them as you go: prices, policies, legal wording, who approves, account access, brand rules. Put the default you would use next to each one, and keep going.
+
 If told to wrap up early, write the spec and put every unanswered decision under **Open questions** with the default you would pick.
 
 ## 4. Write the spec
@@ -91,6 +93,25 @@ Order of work, migration, flag, rollback.
 Each with the default used if nobody answers.
 ```
 
-## 5. Hand off
+## 5. Write the client questions
 
-Reply with the path, the three decisions that matter most, and any open question that blocks work. Do not start building until told to.
+Only if you collected any. Save them to `<cwd>/.plans/<topic>-client-questions.md`, separate from the spec, ready to paste into an email.
+
+- Ten at most, the ones that block work first.
+- Plain words. No file names, plugin names or acronyms the client has not used.
+- One question each, with why it matters in half a sentence, and choices where there are choices.
+- Say what happens if they do not answer: "If we do not hear back, we will use free shipping over $75."
+
+```markdown
+# Questions about <feature in plain words>
+
+We need these answers by <date or stage>.
+
+1. **<Question>** <Why it matters.> <Choices, or what we will do by default.>
+```
+
+The same items stay in the spec under **Open questions**, marked `Client`.
+
+## 6. Hand off
+
+Reply with the path, the client question list if there is one, the three decisions that matter most, and any open question that blocks work. Do not start building until told to.

@@ -1,10 +1,10 @@
 ---
 name: better-ui
-description: "Polishes surfaces, icons and motion with exact values: radius, optical alignment, shadows, image outlines, icon states and transitions. Use when a UI works but looks slightly off, or for a final polish or review pass on WordPress, WooCommerce, Blade, Livewire or React templates."
-argument-hint: "[file, component or page]"
+description: "Polishes surfaces, icons and motion with exact values: radius, optical alignment, shadows, image outlines, icon states and transitions. Use when a UI works but looks slightly off, for a final polish pass, or to walk a whole store from category to checkout. WordPress, WooCommerce, Blade, Livewire or React templates."
+argument-hint: "[file, component or page] | store"
 metadata:
   maintainer: Tyler Johnson
-  version: "1.0.0"
+  version: "2.0.0"
   based-on: "better-ui by Jakub Krehel (MIT), modified by Tyler Johnson"
 ---
 
@@ -24,6 +24,25 @@ The last 10%. Use it once the interaction works. A polish finding never outranks
 With no brand direction, lean bold and graphic: hard edges or one confident radius, solid color, real contrast. Shadows do a job or they go.
 
 Never, unless the brief asks: gradient fills as decoration, gradient text, glass, glow. On wp-admin, dashboards, cart and checkout, stay quiet and conventional.
+
+## What you fix and what you ask about
+
+| Severity | Do |
+|---|---|
+| **Low, Medium** | Fix it now. List it afterward |
+| **High** | Do not touch it. Explain it and ask |
+
+Severities are defined under [Reporting](#reporting). High ones change how something behaves, so they need a yes. Also ask first when a fix would:
+
+- change a shared token or component used outside the pages you were given
+- add a template override or a dependency
+- change the look on purpose instead of making it consistent
+
+Asked only to review? Then change nothing and report everything.
+
+## Store mode
+
+For `store`, read [store-pass.md](store-pass.md) and walk category, product, cart and checkout in that order. The same fix rules apply, and cart and checkout are stricter.
 
 ## Surfaces
 
@@ -104,11 +123,11 @@ Recipes: [icons.md](icons.md), [icon-transitions.md](icon-transitions.md)
 | **Medium** | A visible inconsistency |
 | **Low** | Isolated polish |
 
-One row per cause, listing every place it appears, worst first:
+One row per cause, listing every place it appears, worst first. Two tables with the same columns: **Changed** and **Needs your yes**. Leave out an empty one.
 
 | Severity | Location | Before | After | Why |
 |---|---|---|---|---|
 
 `Location` is `path/to/file:line`.
 
-First line is the verdict: **Block** if any High remains, otherwise **Ship**. Last line is **Not verified**: the states, sizes and browsers you did not check. If nothing needs work, say so and stop.
+First line is the verdict: **Block** if any High remains, otherwise **Ship**. Last line is **Not verified**: the states, sizes and browsers you did not check. If anything is High, end by asking which of those to fix. If nothing needs work, say so and stop.
