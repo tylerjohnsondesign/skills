@@ -11,7 +11,7 @@
     {
       "name": "tj-core",
       "source": "./plugins/tj-core",
-      "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer with a review command.",
+      "description": "A six-phase build flow (define, plan, build, verify, review, ship), house rules, and code and security reviewers for Laravel, WordPress, WooCommerce and React.",
       "category": "development"
     },
     {

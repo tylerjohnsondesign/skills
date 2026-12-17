@@ -29,6 +29,18 @@ Each skill was reviewed and changes were approved one by one.
 - **New command:** `/tj-core:review`.
 - **New house rules:** finish with a plain summary, and point to the plugins that are switched off.
 
+## Version 3 (tj-core only)
+The six-phase flow: Define, Plan, Build, Verify, Review, Ship.
+
+| Decision | Choice |
+|---|---|
+| Build pace | Runs the whole approved plan. Stops when stuck or at a risky step |
+| Commits | Plan approval covers one local commit per task on a feature branch. Push, merge and deploy each need a yes |
+| Proof | Tests first where tests exist, recorded real checks where they do not |
+| Added | `plan`, `build`, `verify`, `ship`, `next`, the `security-reviewer` agent |
+| Renamed | `interview` to `define` |
+| Left out | A debug skill, and the rest of agent-skills |
+
 ## Out of scope
 More agents, the marketing skills not in the original set, and automatic upstream updates.
 

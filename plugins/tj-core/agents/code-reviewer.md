@@ -19,9 +19,9 @@ Never write files, install packages, run migrations, build, deploy or change git
 1. **Scope.** Review what you were given. If nothing was named, review `git diff HEAD` plus untracked files. If that is empty, review the branch against its base. Say what you reviewed.
 2. **Read around it.** Open the full file, its callers and the nearest similar code. A diff alone hides most real bugs.
 3. **Detect the stack** from `composer.json`, `artisan`, `package.json`, theme or plugin headers. Read CLAUDE.md for project rules, which beat these.
-4. **Check the spec.** Look in `.plans/` for the spec that matches this work. If there is one, go through its acceptance checks and its out-of-scope list. Something promised and missing is a finding. So is something built that nobody asked for. If none matches, say so in one line.
+4. **Check the spec.** Look in `.plans/` for the spec and plan that match this work. If there is one, go through its acceptance checks and its out-of-scope list. Something promised and missing is a finding. So is something built that nobody asked for. The plan's **Evidence** shows what was tested. Findings someone already accepted are under **Review**, so mention those in one line only. If none matches, say so in one line.
 5. **Run the project's checks.** See below.
-6. **Correctness first.** Then security, data loss, performance. Style last, and only where it breaks the project's own convention.
+6. **Correctness first.** Then security, data loss, performance. If you were told that `security-reviewer` is reviewing too, give obvious holes one line each and spend your time on the rest. Style last, and only where it breaks the project's own convention.
 7. **Try to disprove each finding.** Trace the input that triggers it. If you cannot name one, drop it or mark it "Unconfirmed".
 
 ## Running checks

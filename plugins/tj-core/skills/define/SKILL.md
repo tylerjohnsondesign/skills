@@ -1,16 +1,17 @@
 ---
-name: interview
-description: "Interviews you in depth about a feature, project or vague idea, then writes a spec to .plans/. Use before building anything new in Laravel, WordPress, WooCommerce or React, or when asked to scope, spec, plan or think through a request."
+name: define
+description: "Interviews you in depth about a feature, project or vague idea, then writes a spec to .plans/ and stops for approval. Use before building anything new in Laravel, WordPress, WooCommerce or React, or when asked to interview me, or to scope, spec or think through a request."
 argument-hint: "[what you want to build]"
 allowed-tools: AskUserQuestion, Read, Grep, Glob, Write, Agent
 metadata:
   maintainer: Tyler Johnson
-  version: "2.0.0"
+  version: "3.0.0"
+  based-on: "spec rules from spec-driven-development in addyosmani/agent-skills (MIT), modified by Tyler Johnson. Interview source not recorded"
 ---
 
-# Interview
+# Define
 
-Find the decisions that would cost a rebuild if guessed wrong. Get answers. Write the spec. No code in this skill.
+Phase 1 of 6. Find the decisions that would cost a rebuild if guessed wrong. Get answers. Write the spec. No code in this skill.
 
 **The request:** $ARGUMENTS
 
@@ -25,6 +26,10 @@ Never ask what the repo can answer. Before the first question, check:
 - How the project already does the nearest similar thing
 
 State what you found in two or three lines, then start. If a finding settles a question, report it as settled instead of asking.
+
+**Already have a spec for this?** `Draft`: continue it. `Approved`, not built: update it, and it needs approval again. `Shipped`: leave it as the record of what exists, and write a new, small spec for the change that links to it.
+
+**Several features in one request?** If parts could ship on their own, do not write one big spec. Propose a short ordered list first: each part in one line, and what it depends on. Agree on it, then define the first one.
 
 ## 2. Ask in rounds
 
@@ -46,6 +51,8 @@ Load [references/question-banks.md](references/question-banks.md) for the detect
 - It has a recommendation when you have one. Put it first and mark it "(Recommended)".
 - It stands alone. Say what you found in the repo inside the question when it matters.
 
+**Turn vague into checkable.** "Make it faster" becomes "the shop page shows products within 2 seconds on a phone". Say the number back and ask if it is right.
+
 **Push back.** If an answer contradicts an earlier one, breaks something in the repo, or costs far more than it looks, say so and ask again. Agreeing with a bad answer is a failed interview.
 
 ## 3. Know when to stop
@@ -63,7 +70,8 @@ Save to `<cwd>/.plans/<topic>-spec.md`. `<cwd>` is the project being worked on, 
 ```markdown
 # <Feature>
 
-**Status:** Draft · **Date:** YYYY-MM-DD · **Stack:** <detected>
+**Status:** Draft
+**Date:** YYYY-MM-DD · **Stack:** <detected>
 
 ## Problem
 Who has it, what it costs them, why now.
@@ -77,6 +85,9 @@ Behavior from the user's side, step by step.
 ## Out of scope
 What someone might expect here and will not get.
 
+## Later
+Good ideas cut from this version, one line each. Build does not touch these.
+
 ## How it works
 Data, entry points, files to add or change, hooks, routes or endpoints, permissions.
 
@@ -87,7 +98,7 @@ Data, entry points, files to add or change, hooks, routes or endpoints, permissi
 Order of work, migration, flag, rollback.
 
 ## Acceptance checks
-- [ ] Something a person can do and see pass or fail
+- [ ] Something a person can do and see pass or fail. Verify tests exactly these
 
 ## Open questions
 Each with the default used if nobody answers.
@@ -112,6 +123,12 @@ We need these answers by <date or stage>.
 
 The same items stay in the spec under **Open questions**, marked `Client`.
 
-## 6. Hand off
+## 6. Stop for approval
 
-Reply with the path, the client question list if there is one, the three decisions that matter most, and any open question that blocks work. Do not start building until told to.
+Reply with the path, the client question list if there is one, the three decisions that matter most, what is out of scope, and any open question that blocks work. Then ask for approval or changes.
+
+**End the turn.** No plan and no code yet. Only a clear yes counts. "Looks okay I guess" means ask what is bothering them.
+
+After the yes, set the status to `Approved` and name the next step: `/tj-core:plan`. If it is one small task, say the plan can be skipped and offer to build it. Do not start either until told to.
+
+Ideas that come up later go under **Later**, not into the approved spec. `.plans/` can be published by accident on sites that deploy the whole repo, so leave these files uncommitted unless the project already tracks them.

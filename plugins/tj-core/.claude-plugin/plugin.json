@@ -1,12 +1,12 @@
 {
   "name": "tj-core",
-  "version": "2.0.0",
-  "description": "House rules, the interview and plain-language skills, and a stack-aware code reviewer with a review command.",
+  "version": "3.0.0",
+  "description": "A six-phase build flow (define, plan, build, verify, review, ship), house rules, and code and security reviewers for Laravel, WordPress, WooCommerce and React.",
   "author": {
     "name": "Tyler Johnson",
     "url": "https://github.com/tylerjohnsondesign"
   },
   "homepage": "https://github.com/tylerjohnsondesign/skills",
   "repository": "https://github.com/tylerjohnsondesign/skills",
-  "keywords": ["interview", "code-review", "wordpress", "laravel", "react"]
+  "keywords": ["workflow", "spec", "planning", "code-review", "wordpress", "laravel", "react"]
 }

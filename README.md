@@ -15,14 +15,24 @@ Inside a session, use `/plugin marketplace add` and `/plugin install` instead. S
 
 ## What is in it
 
-**tj-core** – loads my house rules when a session starts: blunt voice, stack detection, interview first, prove it works, smallest change, ask before commit or deploy, finish with a plain summary.
+**tj-core** – my build flow, plus house rules that load when a session starts.
 
-| | |
-|---|---|
-| `/tj-core:interview` | Asks the questions that matter, then writes a spec to `.plans/`, plus a question list for the client |
-| `/tj-core:plain` | Explains technical work for a client, project manager or developer. With no text, explains the current changes |
-| `/tj-core:review` | Runs the reviewer on the current changes |
-| `code-reviewer` agent | Review with rules for each stack. Checks the spec, can run the project's linters and tests, never edits |
+```
+Define  →  Plan  →  Build  →  Verify  →  Review  →  Ship
+```
+
+| | | |
+|---|---|---|
+| 1 | `/tj-core:define` | Interviews me, then writes a spec. Stops for approval |
+| 2 | `/tj-core:plan` | Breaks the spec into small tasks. Stops for approval |
+| 3 | `/tj-core:build` | Builds the whole plan, one local commit per task on a feature branch. Stops when stuck or at a risky step |
+| 4 | `/tj-core:verify` | Uses the feature for real and records evidence for each acceptance check |
+| 5 | `/tj-core:review` | Fresh code review, and a security review when it matters. Fixes what I choose |
+| 6 | `/tj-core:ship` | Go or no-go, then push, merge and deploy with a yes for each |
+| | `/tj-core:next` | Shows where each piece of work stands and what to run |
+| | `/tj-core:plain` | Explains technical work for a client, project manager or developer. With no text, explains the current changes |
+
+The phases pass work along in two files, `.plans/<topic>-spec.md` and `.plans/<topic>-plan.md`, so I can stop and pick it up in a new session. Small fixes skip the files. Two read-only agents do the reviewing: `code-reviewer` and `security-reviewer`.
 
 **tj-design**
 
@@ -72,8 +82,7 @@ claude plugin update tj-marketing@tylerjohnson
 
 | Add | Put it in |
 |---|---|
-| Skill | `plugins/<plugin>/skills/<name>/SKILL.md`. The `name` must match the folder |
-| Command | `plugins/<plugin>/commands/<name>.md` |
+| Skill or command | `plugins/<plugin>/skills/<name>/SKILL.md`. The `name` must match the folder. Add `disable-model-invocation: true` if only I should start it |
 | Agent | `plugins/<plugin>/agents/<name>.md` |
 | Always-on rule | `plugins/tj-core/house-rules.md`. Keep it short, since it loads every time |
 
