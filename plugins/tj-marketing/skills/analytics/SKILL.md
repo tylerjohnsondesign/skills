@@ -1,6 +1,6 @@
 ---
 name: analytics
-description: "Sets up, audits and debugs tracking: the WooCommerce GA4 purchase funnel, GTM, events, UTMs, consent, server-side purchases, and route changes in Laravel and React apps. Has a quick health check and a one-page monthly client report. Use when numbers don't match, purchases double count, revenue looks wrong, or someone asks what to track, whether tracking works, or for a client's monthly numbers. For organic traffic drops, use seo-audit."
+description: "Sets up, audits and fixes tracking: GA4, GTM, events, UTMs, consent, WooCommerce purchases. Use when numbers don't match or double count, to check tracking, or for a client's monthly report. Traffic drops: seo-audit."
 argument-hint: "[problem] | check [site] | report [client, month]"
 metadata:
   maintainer: Tyler Johnson

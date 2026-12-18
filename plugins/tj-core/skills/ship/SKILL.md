@@ -1,6 +1,6 @@
 ---
 name: ship
-description: "Releases finished work: go or no-go check, rollback plan, then push, merge and deploy with a separate yes for each, then checks after release."
+description: "Go or no-go, then push, merge and deploy with a yes for each."
 argument-hint: "[topic, default: the reviewed plan]"
 disable-model-invocation: true
 metadata:
@@ -26,7 +26,7 @@ Read the plan and spec, then look at the real state. Do not take the file's word
 | Check | No-go when |
 |---|---|
 | Plan is `Reviewed` | It is not. Name the missing phase |
-| Code matches what was reviewed | There are later commits or uncommitted changes |
+| Code matches what was reviewed | There are later commits, or uncommitted changes outside `.plans/` and `.devcontainer/` |
 | Project checks | Tests, lint or build fail when run now |
 | Evidence | An acceptance check failed, or an important one was not checked |
 | Findings | A Critical or High is open and was not accepted in writing |
@@ -57,7 +57,7 @@ Five lines or so, saved under **Release** in the plan. Steps, rollback and check
 
 Ask, wait, do it, report. Then ask for the next.
 
-1. **Push and open a pull request.** Title and text say what changed, why, how it was tested and how to undo it, for a reviewer who was not here.
+1. **Push and open a pull request.** Title and text say what changed, why, how it was tested and how to undo it, for a reviewer who was not here. No Claude attribution in the title or text.
 2. **Merge.** Say what it sets off. Wait for the automatic checks to pass first.
 3. **Deploy,** if it is a separate step. Name the site and the environment.
 
@@ -83,4 +83,4 @@ A rollback sign shows up? Say so at once and recommend rolling back. It still ne
 - List the spec's **Later** ideas and what was **Noticed, not touched**. Ask if any should be defined next.
 - Offer to delete the feature branch. Ask first.
 
-End with the plain summary from the house rules.
+End with the **Summary for my PM** from the house rules.

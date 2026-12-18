@@ -1,6 +1,6 @@
 ---
 name: customer-research
-description: "Finds out what a client's customers actually think, starting with store data already on hand (orders, refunds, reviews, site search, support tickets), then public sources, then interviews and surveys. Use to synthesize feedback, judge what is safe to conclude from quotes or reviews, build personas or jobs-to-be-done, or decide what to ask next. Removes personal data before analysis. Covers WooCommerce stores, service businesses and apps."
+description: "Finds out what a client's customers think, from orders, reviews, support tickets, public sources and interviews. Use to synthesize feedback, build personas or jobs-to-be-done, or decide what to ask customers next."
 metadata:
   maintainer: Tyler Johnson
   version: "2.0.0"

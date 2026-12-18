@@ -1,6 +1,6 @@
 ---
 name: build
-description: "Builds every task in an approved plan from .plans/, proving and committing each one on a feature branch, and stops only when stuck or at a risky step. Use to start or resume building after a plan is approved. Also handles a small, clear change with no plan."
+description: "Builds an approved plan from .plans/, one tested commit per task on a feature branch, stopping at risky steps. Use to start or resume a build, or for a small, clear change."
 argument-hint: "[topic, default: the approved plan]"
 metadata:
   maintainer: Tyler Johnson
@@ -27,7 +27,7 @@ Read `.plans/<topic>-plan.md` and its spec. Trust the files over your memory of 
 
 Then check git:
 
-- **Uncommitted changes** that are not `.plans/` files or your own half-finished task: list them, ask what to do with them, and end your turn. Do this even if you could work around them. "I'll leave it alone" is not an answer, because a later task may need that file.
+- **Uncommitted changes** that are not in `.plans/` or `.devcontainer/`, or your own half-finished task: list them, ask what to do with them, and end your turn. Do this even if you could work around them. "I'll leave it alone" is not an answer, because a later task may need that file.
 - **On the main branch:** create the branch named in the plan. Never commit to main.
 - **Not a git project:** say there are no undo points, and ask before going on.
 
@@ -47,7 +47,7 @@ Set the status to `Building` and say it in one line: "Building tasks 1 and 2. St
 4. **Write the smallest change that passes.** Match the code around it. No extra options, layers or cleanup, and no code for a later task, even when it is two lines in the same file.
 5. **Prove it works.** Run that test or check, then the project's tests, lint and build. Same code, same command: once is enough.
 6. **Read the diff before committing.** Every changed line must belong to this task. Take out anything for a later one, including extra functions and imports. Code that slips in here skips its own proof and its own stop.
-7. **Commit** this task's files by name. Never `git add -A`. Leave `.plans/` out unless `git ls-files .plans` shows the project already tracks it. Use the project's message style. One task, one commit.
+7. **Commit** this task's files by name. Never `git add -A`. Leave `.plans/` out unless `git ls-files .plans` shows the project already tracks it. Never stage `.devcontainer/`. Use the project's message style and the developer's git identity, with no Claude co-author or attribution line. One task, one commit.
 8. **Tick the box** in the plan, then go to the next task without asking.
 
 Never weaken a test, skip it or silence a warning to get past it. If the test is wrong, say why before changing it.

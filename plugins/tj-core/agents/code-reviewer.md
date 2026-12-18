@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: "Read-only code reviewer for Laravel, WordPress, WooCommerce and React. Use after writing or changing code, before a commit, or when asked to review a diff, branch or file. Finds real bugs and security holes first, then stack-specific problems. Checks the change against its spec in .plans/ and can run the project's own linters and tests. Never edits files."
+description: "Read-only code reviewer for Laravel, WordPress, WooCommerce and React. Use after changing code, before a commit, or to review a diff, branch or file. Never edits files."
 tools: Read, Grep, Glob, Bash
 color: red
 ---

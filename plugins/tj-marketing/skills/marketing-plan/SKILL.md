@@ -1,6 +1,6 @@
 ---
 name: marketing-plan
-description: "Writes a marketing plan a client can act on: a 90-day plan by default, a full 12-month plan on request. Use when someone needs channels, budget, owners and goals in one document, or to sequence several initiatives. Built for WooCommerce stores and service businesses, with a SaaS mode for funded apps. Also picks 3-5 ideas from a library of 139 when someone asks what to try next or how to get more orders or leads. Run product-marketing first if positioning is unclear."
+description: "Writes a client marketing plan: 90 days by default, 12 months on request, with channels, budget, owners and goals. Also picks ideas to try next for more orders or leads. Unclear positioning: product-marketing first."
 argument-hint: "[client or goal] | ideas [goal]"
 metadata:
   maintainer: Tyler Johnson

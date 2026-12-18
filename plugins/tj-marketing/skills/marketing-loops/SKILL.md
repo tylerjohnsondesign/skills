@@ -1,6 +1,6 @@
 ---
 name: marketing-loops
-description: "Sets up recurring marketing checks an agent runs on a schedule or trigger, each with a self-check, memory and a stop rule. Use when someone wants a weekly or daily automated check, or asks what a retainer should watch: broken checkout, feed errors, abandoned carts, review requests, SEO after plugin updates, rankings, ads. Built for WordPress/WooCommerce clients, plus Laravel and React apps. Offers to schedule a loop once it is approved. For one-off ideas, use marketing-plan."
+description: "Sets up recurring marketing checks an agent runs on a schedule: checkout, feeds, carts, reviews, rankings, ads. Use for weekly or daily automated checks, or what a retainer should watch. One-off ideas: marketing-plan."
 metadata:
   maintainer: Tyler Johnson
   version: "2.0.0"

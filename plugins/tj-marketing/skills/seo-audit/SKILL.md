@@ -1,6 +1,6 @@
 ---
 name: seo-audit
-description: "Audits SEO and AI search on WordPress, WooCommerce, Laravel and React sites, and names where each fix goes. Use when traffic dropped, a page won't rank or index, canonicals, redirects, titles, speed or local SEO look wrong, before or after a site launch, or when asking how to get cited in ChatGPT, Perplexity or AI Overviews, llms.txt, AI crawlers, AEO or GEO. Writes a client summary and a developer task list. For pages at scale use programmatic-seo."
+description: "Audits SEO and AI search, and names where each fix goes. Use when traffic drops, a page won't rank or index, around a site launch, or to get cited in ChatGPT or AI Overviews. Page sets: programmatic-seo."
 argument-hint: "[site or problem] | launch [site] | ai [site]"
 metadata:
   maintainer: Tyler Johnson

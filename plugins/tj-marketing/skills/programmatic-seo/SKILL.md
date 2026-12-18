@@ -1,6 +1,6 @@
 ---
 name: programmatic-seo
-description: "Plans and builds SEO pages at scale from templates and real data on WordPress (custom post types, ACF), WooCommerce (attributes, categories), Laravel or React. Use for location, service-area, comparison, compatibility, directory or '[X] for [Y]' page sets, or to judge whether a set will rank or look thin. Includes a thin-page gate before anything is indexed. For audits use seo-audit, for editorial planning use content-strategy."
+description: "Plans and builds SEO pages at scale from templates and data: locations, service areas, comparisons, directories. Use for page sets, or to judge if they will rank or look thin. Audits: seo-audit."
 metadata:
   maintainer: Tyler Johnson
   version: "2.0.0"

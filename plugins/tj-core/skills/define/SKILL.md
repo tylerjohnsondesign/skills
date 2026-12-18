@@ -1,6 +1,6 @@
 ---
 name: define
-description: "Interviews you in depth about a feature, project or vague idea, then writes a spec to .plans/ and stops for approval. Use before building anything new in Laravel, WordPress, WooCommerce or React, or when asked to interview me, or to scope, spec or think through a request."
+description: "Interviews you about a feature or vague idea, then writes a spec to .plans/ and stops for approval. Use before building anything new, or when asked to interview me, scope, spec or think through a request."
 argument-hint: "[what you want to build]"
 allowed-tools: AskUserQuestion, Read, Grep, Glob, Write, Agent
 metadata:

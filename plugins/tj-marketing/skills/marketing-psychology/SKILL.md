@@ -1,6 +1,6 @@
 ---
 name: marketing-psychology
-description: "Applies buyer psychology to a specific page: product, cart, checkout, pricing or service landing. Use when someone asks why visitors don't buy, how to present a price, whether a persuasion tactic is honest, or which bias or mental model applies (anchoring, social proof, scarcity, loss aversion, framing). Give it a page URL for a conversion review: the top 5 fixes with the exact replacement words. Covers WooCommerce stores, service sites and apps. For what customers said, use customer-research."
+description: "Applies buyer psychology to a product, cart, checkout, pricing or landing page. Use when visitors don't buy, to frame a price, judge if a tactic is honest, or get the top 5 fixes with exact words."
 argument-hint: "[question] | review [page URL]"
 metadata:
   maintainer: Tyler Johnson

@@ -1,6 +1,6 @@
 ---
 name: security-reviewer
-description: "Read-only security reviewer for Laravel, WordPress, WooCommerce and React. Use when a change touches logins, permissions, payments, uploads, customer data, webhooks or public endpoints, or when asked if code is safe. Reports only holes with a realistic way to exploit them. Never edits files."
+description: "Read-only security reviewer. Use when a change touches logins, permissions, payments, uploads, customer data, webhooks or public endpoints, or when asked if code is safe. Never edits files."
 tools: Read, Grep, Glob, Bash
 color: orange
 ---

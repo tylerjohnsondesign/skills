@@ -1,6 +1,6 @@
 ---
 name: verify
-description: "Proves finished work does what its spec says, with recorded evidence for every acceptance check, by using it for real on local or staging. Use after build, or when asked to test, confirm or prove that something works in WordPress, WooCommerce, Laravel or React."
+description: "Proves finished work meets its spec, with evidence for each acceptance check, on local or staging. Use after build, or when asked to test, confirm or prove something works."
 argument-hint: "[topic or feature, default: the built plan]"
 metadata:
   maintainer: Tyler Johnson
@@ -58,7 +58,7 @@ Fill in **Evidence** in the plan:
 
 ## 4. Deal with failures
 
-- **Small miss:** find the cause, fix it, rerun that check and anything the fix touches. Commit it to the feature branch if the plan was approved. Keep the first result in the table: "Failed, fixed in `abc123`, now passes."
+- **Small miss:** find the cause, fix it, rerun that check and anything the fix touches. Commit it to the feature branch, as in build, if the plan was approved. Keep the first result in the table: "Failed, fixed in `abc123`, now passes."
 - **Missing piece or wrong design:** do not patch around it. Say what is wrong and go back to `/tj-core:plan`.
 - **Risky fix** (payments, permissions, data): ask first.
 

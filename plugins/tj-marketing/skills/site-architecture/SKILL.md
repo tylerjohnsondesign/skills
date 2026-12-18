@@ -1,6 +1,6 @@
 ---
 name: site-architecture
-description: "Plans or restructures a website: which pages it needs, hierarchy, navigation, URLs, internal links, and redirect maps for migrations. Covers WordPress permalinks and taxonomies, WooCommerce categories vs tags vs attributes, Laravel routes and React apps. Use when asking where something belongs, changing URLs, or moving platforms. Not XML sitemaps (seo-audit) or choosing topics (content-strategy)."
+description: "Plans site structure: pages, hierarchy, navigation, URLs, internal links and redirect maps for migrations. Use when deciding where something belongs, changing URLs or moving platforms. Topics: content-strategy."
 metadata:
   maintainer: Tyler Johnson
   version: "2.0.0"

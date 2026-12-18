@@ -1,6 +1,6 @@
 ---
 name: product-marketing
-description: "Creates and maintains a client's marketing context file: offer, ideal customer, positioning, competitors, customer language, brand voice, proof and goals, plus store numbers for WooCommerce clients. Use first on any new client or project, when positioning or audience changes, when asked whether positioning is clear enough, or to log what a campaign taught us. The other marketing skills read this file."
+description: "Creates and updates a client's marketing context file: offer, customer, positioning, competitors, voice and proof. Use first on any new client, when positioning changes, or to log what a campaign taught us."
 metadata:
   maintainer: Tyler Johnson
   version: "2.0.0"

@@ -1,6 +1,6 @@
 ---
 name: review
-description: "Reviews current changes, a branch, a PR or a file with fresh reviewers: code always, security when the change is sensitive. Then fixes what is chosen and offers to simplify the new code. Use after verify, before merging, or when asked for a code review."
+description: "Code review with fresh reviewers, plus security review when the change is sensitive, then fixes what is chosen. Use after verify, before merging, or when asked to review a change, branch, PR or file."
 argument-hint: "[file, branch, PR number or topic, default: current work]"
 metadata:
   maintainer: Tyler Johnson
@@ -25,7 +25,7 @@ If the work has a plan that is not `Verified`, say so and suggest `/tj-core:veri
 - **Always:** the `tj-core:code-reviewer` agent.
 - **At the same time,** the `tj-core:security-reviewer` agent, if the change touches logins, permissions, payments, uploads, customer data, webhooks, database queries with outside input, or any public form, route or endpoint. Not sure? Run it.
 
-**Already reviewed?** If the plan's **Review** section holds findings for this exact commit and nothing is uncommitted, do not run the reviewers again. Pick up from those findings at step 4.
+**Already reviewed?** If the plan's **Review** section holds findings for this exact commit and nothing outside `.plans/` and `.devcontainer/` is uncommitted, do not run the reviewers again. Pick up from those findings at step 4.
 
 Start both in one message so they run together. Give each the target, the project path, the spec and plan paths, and who else is reviewing. Leave out your opinion of the code and why you wrote it that way. The point is a read that is not anchored on yours.
 
@@ -47,7 +47,7 @@ With a plan, write the date, commit, verdict and every finding under **Review** 
 
 1. **Fix the cause,** nothing else. Where tests exist, add one that fails without the fix.
 2. **Rerun** the project's checks and any acceptance check the fix could affect. Update its evidence.
-3. **Commit** the code to the feature branch if the plan was approved. Otherwise ask. Leave `.plans/` out unless the project already tracks it.
+3. **Commit** the code to the feature branch, as in build, if the plan was approved. Otherwise ask.
 4. **Was it Critical, High or a large fix? Start the `tj-core:code-reviewer` agent on that commit,** and `tj-core:security-reviewer` too if it is a security fix. Passing tests do not replace this, and neither does your own reading of it. Wait for the result.
 
 Two rounds at most. If it still fails, the design is the problem, so go back to `/tj-core:plan`.
@@ -63,7 +63,7 @@ Only once nothing Critical or High is open. Read the new code once more and look
 
 List up to five, each with what it saves, and ask. None worth it? Say so in one line.
 
-**Same behavior, exactly.** Same results, errors and side effects. Only code from this change. Tests must pass without being edited. Rerun the checks, and commit separately from the fixes.
+**Same behavior, exactly.** Same results, errors and side effects. Only code from this change. Tests must pass without being edited. Rerun the checks, and commit separately from the fixes, as in build.
 
 ## 6. Finish
 

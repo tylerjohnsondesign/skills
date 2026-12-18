@@ -1,6 +1,6 @@
 ---
 name: next
-description: "Shows where each piece of work in .plans/ stands and the exact command to run next."
+description: "Shows where work in .plans/ stands and what to run next."
 argument-hint: "[topic, default: everything open]"
 disable-model-invocation: true
 metadata:
@@ -18,7 +18,7 @@ Read only. Change nothing and start nothing.
 
 Read every `*-spec.md` and `*-plan.md` in `.plans/`. For each plan with a branch, check git: does the branch exist, what was its last commit, and is anything uncommitted?
 
-The file and the code can disagree. Trust what git shows, and say so. Commits made after the **Review** commit mean it is no longer reviewed. `.plans/` files do not count.
+The file and the code can disagree. Trust what git shows, and say so. Commits made after the **Review** commit mean it is no longer reviewed. `.plans/` and `.devcontainer/` files do not count.
 
 ## 2. Work out the next step
 

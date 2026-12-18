@@ -1,6 +1,6 @@
 ---
 name: plain
-description: "Rewrites or explains technical ideas in clear, plain language for a client, project manager or developer. Use when an explanation is confusing, vague or full of jargon, when a client needs to understand technical work, or to explain the current code changes. With no text given, it explains the current git diff."
+description: "Explains technical work in plain language for a client, project manager or developer. Use when something is confusing or full of jargon, or to explain the current changes."
 argument-hint: "[text or topic, default: current changes] [for client | pm | developer]"
 metadata:
   maintainer: Tyler Johnson

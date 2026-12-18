@@ -1,6 +1,6 @@
 ---
 name: content-strategy
-description: "Plans what content a client should publish and in what order: buying guides, category copy, local service pages, topic clusters and calendars, scored by expected revenue per page and sized to the hours available. Use for content plans, topic priorities, keyword-to-page mapping, or why posts bring traffic but no customers. Covers WordPress, WooCommerce and app sites. For technical or on-page problems use seo-audit; for hundreds of templated pages use programmatic-seo."
+description: "Plans what content a client should publish and in what order, scored by expected revenue. Use for content plans, topic priorities, keyword-to-page mapping, or posts with traffic but no customers. Templated pages: programmatic-seo."
 metadata:
   maintainer: Tyler Johnson
   version: "2.0.0"

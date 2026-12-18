@@ -1,6 +1,6 @@
 ---
 name: plan
-description: "Turns an approved spec into an ordered list of small, provable tasks in .plans/, then stops for approval. Use after define, when a spec exists and needs breaking down, or when work is too big to build in one go. Changes no code."
+description: "Turns an approved spec into small, provable tasks in .plans/, then stops for approval. Use after define, or when work is too big to build in one go."
 argument-hint: "[topic, default: the approved spec]"
 metadata:
   maintainer: Tyler Johnson

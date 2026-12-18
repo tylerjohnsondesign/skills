@@ -13,6 +13,8 @@ claude plugin install tj-marketing@tylerjohnson
 
 Inside a session, use `/plugin marketplace add` and `/plugin install` instead. Start a new session afterward.
 
+tj-core keeps commits in the developer's name, with no Claude credit line. Claude Code adds that line on its own, so also set `"attribution": {"commit": "", "pr": ""}` in `~/.claude/settings.json`.
+
 ## What is in it
 
 **tj-core** – my build flow, plus house rules that load when a session starts.

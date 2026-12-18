@@ -27,7 +27,7 @@ Each skill was reviewed and changes were approved one by one.
 - **Renamed:** ste to plain.
 - **New modes:** `animate review`, `better-ui store`, `seo-audit launch` and `ai`, `analytics check` and `report`, `marketing-plan ideas`, `marketing-psychology review`.
 - **New command:** `/tj-core:review`.
-- **New house rules:** finish with a plain summary, and point to the plugins that are switched off.
+- **New house rules:** finish with a plain summary, and commits stay in the developer's name, never `.devcontainer/`.
 
 ## Version 3 (tj-core only)
 The six-phase flow: Define, Plan, Build, Verify, Review, Ship.
